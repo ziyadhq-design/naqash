@@ -44,12 +44,12 @@ codex login
 
 ## التثبيت
 
-انسخ رابط هذا المستودع من زر Code، وضعه مكان `REPO_URL`:
+شغّل هذا الأمر في الطرفية:
 
 </div>
 
 ```bash
-git clone REPO_URL ~/.claude/skills/naqash
+git clone https://github.com/ziyadhq-design/naqash.git ~/.claude/skills/naqash
 ```
 
 <div dir="rtl">

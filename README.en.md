@@ -36,10 +36,10 @@ codex login
 
 ## Install
 
-Copy this repository's URL from the Code button and use it in place of `REPO_URL`:
+Run this in your terminal:
 
 ```bash
-git clone REPO_URL ~/.claude/skills/naqash
+git clone https://github.com/ziyadhq-design/naqash.git ~/.claude/skills/naqash
 ```
 
 Or download the ZIP and put the files in `~/.claude/skills/naqash/`, with `SKILL.md` directly inside. Then open a new Claude Code session.
