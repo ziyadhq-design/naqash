@@ -1,0 +1,3 @@
+# Windows would otherwise turn line endings into CRLF and break the bash script
+*.sh text eol=lf
+*.md text eol=lf
